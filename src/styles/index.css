@@ -377,8 +377,6 @@ html.theme-swap, html.theme-swap * { transition: background-color 0.35s ease, bo
 .person__face { position: relative; display: block; width: clamp(150px, 15vw, 216px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--bg-2);
   border: 2px solid var(--line-2); box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px var(--line); }
 .person__face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
-/* Ataur's photo is a wide selfie: move in on his face (at 71% across, 61% down the frame) */
-.person__face img[src*="team-ataur"] { object-position: 50% 50%; transform: scale(1.55) translate(-19%, -5%); }
 .person figcaption { display: grid; gap: 6px; }
 .person__name { font: 500 clamp(17px, 1.4vw, 20px)/1.2 var(--sans); letter-spacing: -0.02em; }
 .person__role { font: 400 12px/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }

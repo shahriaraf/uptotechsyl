@@ -108,7 +108,7 @@ export const team = [
   { name: 'Shoumo S. Araf', role: 'Project manager', image: 'team-shoumo' },
   { name: 'Ripa', role: 'Laravel developer', image: 'team-ripa' },
   { name: 'Hasan Md. Eyahiya', role: 'UI/UX designer', image: 'team-hasan' },
-  { name: 'Srity', role: 'SEO specialist', image: 'team-srity' },
+  { name: 'Sayem Ahmed Shayeed', role: 'App developer', image: 'team-sayem' },
 ];
 
 /** `srcset` for an image written by scripts/optimize-images.mjs */

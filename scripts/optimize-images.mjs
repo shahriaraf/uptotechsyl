@@ -42,19 +42,19 @@ const COVER = [
   ['7.jpg', 'wall-print-impossible', [520], 4 / 5, { extract: 'left' }],
   ['booklogo.jpeg', 'wall-logo-boisell', [520], 4 / 5, { contain: 0.86 }],
   // team portraits, 4:5
-  ['sirimg.jpeg', 'team-ataur', [360, 640], 4 / 5],
-  ['my img.jpeg', 'team-farhana', [360, 640], 4 / 5],
-  ['araf.jpeg', 'team-shoumo', [360, 640], 4 / 5],
+  ['team-ataur.jpg', 'team-ataur', [360, 640], 4 / 5],
+  ['team-farhana.jpg', 'team-farhana', [360, 640], 4 / 5],
+  ['team-shoumo.jpg', 'team-shoumo', [360, 640], 4 / 5],
   ['ripa.jpeg', 'team-ripa', [360, 640], 4 / 5],
   ['hasan.jpeg', 'team-hasan', [360, 640], 4 / 5],
-  ['sritypic.jpeg', 'team-srity', [360, 640], 4 / 5],
+  ['team-sayem.jpg', 'team-sayem', [360, 640], 4 / 5],
 ];
 
 const INK = { r: 0x0b, g: 0x0c, b: 0x0b };
 
 /** team portraits with the background removed in Canva (design/originals/cutouts), set on a transparent
     4:5 canvas: trimmed to the person, scaled to one height and stood on the bottom edge, centred */
-const CUTOUTS = ['team-ataur', 'team-farhana', 'team-shoumo', 'team-ripa', 'team-hasan', 'team-srity'];
+const CUTOUTS = ['team-ataur', 'team-farhana', 'team-shoumo', 'team-ripa', 'team-hasan', 'team-sayem'];
 
 /** the studio portrait: the cutout standing on one shared backdrop (near black, a tea-green light behind
     the shoulders and one solid tea-green ring), so six different photos read as one set */
